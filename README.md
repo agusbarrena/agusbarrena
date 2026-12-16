@@ -13,7 +13,6 @@ something people can actually use.
 | 🛡️ [**DeliGuard**](https://github.com/agusbarrena/DeliGuard) | Detects memory-poisoning attacks on LLM agents: finds the set of harmless-looking memories that together made the agent act maliciously | Breaks **93–95%** of attacks vs. 12–26% for the state of the art · ModernBERT, adversarial training |
 | 🎮 [**DeliGuard Game**](https://github.com/agusbarrena/deliguard-game) | Web game where you compete against our detector, as attacker or defender, on real agent runs | Built for **AI Fest 2026** · FastAPI, Docker |
 | 🛰️ [**Oil well pad detection**](https://github.com/agusbarrena/deteccion-locaciones-petroleras) | Detects new oil well pads in Vaca Muerta from Sentinel-2 satellite imagery | Spots them **~2 months before drilling** · Siamese U-Net, PyTorch |
-| 🚗 [**SUV price prediction**](https://github.com/agusbarrena/prediccion-precios-suvs) | Estimates the market price of SUVs listed in Argentina, with an interactive app | **R² 0.94** · XGBoost, Streamlit |
 
 ### Tech I work with
 
